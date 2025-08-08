@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #0ea5e9; /* sky-500 */
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-2xl px-5 py-2 font-medium border border-black/10;
+}
+.btn-primary {
+  @apply bg-black text-white hover:bg-black/90;
+}
+.btn-outline {
+  @apply bg-white hover:bg-black/5;
+}
+.card {
+  @apply rounded-2xl border border-black/10 bg-white shadow-sm;
+}
